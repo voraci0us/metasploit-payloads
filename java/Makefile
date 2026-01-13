@@ -7,6 +7,9 @@ all: android
 android:
 		mvn package -Dandroid.sdk.path=${ANDROID_HOME} -Dandroid.release=true -P deploy
 
+android-modern:
+		mvn package -Dandroid.sdk.path=${ANDROID_HOME} -Dandroid-modern.release=true -P deploy
+
 java:
 		mvn package
 
